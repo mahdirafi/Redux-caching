@@ -1,0 +1,197 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Rahim Uddin",
+      "email": "rahim.uddin@example.com",
+      "phone": "+8801711000001",
+      "age": 28,
+      "city": "Dhaka",
+      "role": "Frontend Developer",
+      "isActive": true
+    },
+    {
+      "id": "2",
+      "name": "Mahdi Hasan",
+      "email": "mahdi.hasan@example.com",
+      "phone": "+8801711000002",
+      "age": 25,
+      "city": "Swarupkati",
+      "role": "UI/UX Designer",
+      "isActive": true
+    },
+    {
+      "id": "3",
+      "name": "Karim Hossain",
+      "email": "karim.hossain@example.com",
+      "phone": "+8801711000003",
+      "age": 32,
+      "city": "Mahamudkati",
+      "role": "Backend Developer",
+      "isActive": true
+    },
+    {
+      "id": "4",
+      "name": "Nusrat Jahan",
+      "email": "nusrat.jahan@example.com",
+      "phone": "+8801711000004",
+      "age": 27,
+      "city": "Rajshahi",
+      "role": "Project Manager",
+      "isActive": true
+    },
+    {
+      "id": "5",
+      "name": "Imran Khan",
+      "email": "imran.khan@example.com",
+      "phone": "+8801711000005",
+      "age": 30,
+      "city": "Khulna",
+      "role": "DevOps Engineer",
+      "isActive": true
+    },
+    {
+      "id": "6",
+      "name": "Sadia Islam",
+      "email": "sadia.islam@example.com",
+      "phone": "+8801711000006",
+      "age": 24,
+      "city": "Barishal",
+      "role": "QA Engineer",
+      "isActive": true
+    },
+    {
+      "id": "7",
+      "name": "Tanvir Ahmed",
+      "email": "tanvir.ahmed@example.com",
+      "phone": "+8801711000007",
+      "age": 29,
+      "city": "Rangpur",
+      "role": "Full Stack Developer",
+      "isActive": true
+    },
+    {
+      "id": "8",
+      "name": "Mehedi Hasan",
+      "email": "mehedi.hasan@example.com",
+      "phone": "+8801711000008",
+      "age": 26,
+      "city": "Mymensingh",
+      "role": "Mobile Developer",
+      "isActive": true
+    },
+    {
+      "id": "9",
+      "name": "Arif Chowdhury",
+      "email": "arif.chowdhury@example.com",
+      "phone": "+8801711000009",
+      "age": 35,
+      "city": "Cumilla",
+      "role": "Tech Lead",
+      "isActive": true
+    },
+    {
+      "id": "10",
+      "name": "Sumaiya Rahman",
+      "email": "sumaiya.rahman@example.com",
+      "phone": "+8801711000010",
+      "age": 28,
+      "city": "Dhaka",
+      "role": "Data Analyst",
+      "isActive": true
+    },
+    {
+      "id": "10",
+      "name": "Sumaiya Barma",
+      "email": "sumaiya.rahman@example.com",
+      "phone": "+8801711000010",
+      "age": 28,
+      "city": "Dhaka",
+      "role": "Data Analyst",
+      "isActive": true
+    }
+  ],
+  "post": [
+    {
+      "id": "1",
+      "userId": 1,
+      "title": "Getting Started with React Hooks",
+      "body": "Hooks let you use state and lifecycle features in function components.",
+      "likes": 24,
+      "createdAt": "2026-11-01"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "title": "Design Tips for Better UI",
+      "body": "Consistent spacing and a clear color palette make interfaces feel professional.",
+      "likes": 41,
+      "createdAt": "2026-11-03"
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "title": "Building REST APIs with Express",
+      "body": "Structure your routes, controllers, and middleware for a clean backend.",
+      "likes": 18,
+      "createdAt": "2026-11-05"
+    },
+    {
+      "id": "4",
+      "userId": 4,
+      "title": "Managing Agile Sprints",
+      "body": "Short sprints and clear goals keep the whole team aligned.",
+      "likes": 12,
+      "createdAt": "2026-11-07"
+    },
+    {
+      "id": "5",
+      "userId": 5,
+      "title": "CI/CD Basics for Beginners",
+      "body": "Automate testing and deployment to ship faster with fewer bugs.",
+      "likes": 30,
+      "createdAt": "2026-11-09"
+    },
+    {
+      "id": "6",
+      "userId": 6,
+      "title": "Why Testing Matters",
+      "body": "Good tests catch bugs early and give you confidence when refactoring.",
+      "likes": 15,
+      "createdAt": "2026-11-11"
+    },
+    {
+      "id": "7",
+      "userId": 7,
+      "title": "Full Stack Project Workflow",
+      "body": "Plan your database, API, and UI together before writing code.",
+      "likes": 37,
+      "createdAt": "2026-11-13"
+    },
+    {
+      "id": "8",
+      "userId": 8,
+      "title": "Visualizing Data Simply",
+      "body": "Choose the right chart type so your data tells a clear story.",
+      "likes": 22,
+      "createdAt": "2026-11-15"
+    },
+    {
+      "id": "9",
+      "userId": 1,
+      "title": "Tailwind CSS Productivity Tricks",
+      "body": "Utility classes speed up styling once you learn the core patterns.",
+      "likes": 52,
+      "createdAt": "2026-11-17"
+    },
+    {
+      "id": "10",
+      "userId": 9,
+      "title": "Leading a Dev Team",
+      "body": "Clear communication and code reviews build a strong engineering culture.",
+      "likes": 28,
+      "createdAt": "2026-11-19"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
